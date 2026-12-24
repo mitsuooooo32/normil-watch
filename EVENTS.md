@@ -2,6 +2,8 @@
 
 全15件
 
+※TIGETは監視していません
+
 ## 2026年12月
 
 - **2026/12/24** [RIZE PRODUCTION × UP DANCE ENTERTAINMENT 『RIZE UP!! mini』〜Xmas LIVE〜](https://ticketdive.com/event/xy4qRzn91W9UzBIjV5Lj)  
