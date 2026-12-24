@@ -1,0 +1,8 @@
+{
+  "group": "NORMiL",
+  "names": ["NORMiL", "NORMIL"],
+  "interval_minutes": 15,
+  "remind_minutes": 5,
+  "ntfy_server": "https://ntfy.sh",
+  "ntfy_topic": ""
+}
