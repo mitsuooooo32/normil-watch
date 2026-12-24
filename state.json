@@ -10,6 +10,7 @@
    "https://ticketdive.com/event/KP_0126",
    "https://ticketdive.com/event/KP__0109",
    "https://ticketdive.com/event/MoMtJQjtireesWNSysmH",
+   "https://ticketdive.com/event/idolmariage_93",
    "https://ticketdive.com/event/kanfes_0119",
    "https://ticketdive.com/event/kanfes_270123",
    "https://ticketdive.com/event/keina20271",
@@ -114,6 +115,22 @@
     "title": "Girls Carnival vol.20",
     "unclear": false,
     "venue": "日暮里ネコシアター"
+   },
+   "https://ticketdive.com/event/idolmariage_93": {
+    "checked": "2026-12-24T18:05+09:00",
+    "date": "2027/01/10",
+    "detail_fails": 0,
+    "first": "2026-12-24T18:05+09:00",
+    "reminded": [
+     "2026-12-24T23:00+09:00"
+    ],
+    "sales": [
+     "2026-12-24T23:00+09:00"
+    ],
+    "status": "これから受付",
+    "title": "アイドルマリアージュVol.93～全組25分SP～",
+    "unclear": false,
+    "venue": "DHNoA"
    },
    "https://ticketdive.com/event/kanfes_0119": {
     "checked": "2026-12-24T11:39+09:00",

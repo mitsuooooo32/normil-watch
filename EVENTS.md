@@ -1,8 +1,12 @@
 # NORMiL 出演イベント
 
-全15件
+全16件
 
 ※TIGETは監視していません
+
+## これから発売
+
+- **12/24(木) 23:00** [アイドルマリアージュVol.93～全組25分SP～](https://ticketdive.com/event/idolmariage_93)(TicketDive)
 
 ## 2026年12月
 
@@ -22,6 +26,9 @@
 
 - **2027/01/09** [1/9(土) KAWAII PARTY CIRCUIT](https://ticketdive.com/event/KP__0109)  
   渋谷6会場 / TicketDive / 申込受付中
+- **2027/01/10** [アイドルマリアージュVol.93～全組25分SP～](https://ticketdive.com/event/idolmariage_93)  
+  DHNoA / TicketDive / これから受付  
+  発売: 12/24(木) 23:00
 - **2027/01/12** [寒い冬をぶっ飛ばせ！新春おめでとうSP企画「 Cream☆Live SP Vol.3 拡大版 」](https://ticketdive.com/event/CreamLiveSPVol3)  
   浅草VAMPKIN / TicketDive / 申込受付中
 - **2027/01/16** [2027/1/16(土)【eN】立花けいな生誕祭2027『けいなバースデーパーティー〜30歳でもまだまだビューティー！大好きなみんなにお祝いしてもらいたい♡〜』@渋谷GUILTY](https://ticketdive.com/event/keina20271)  
