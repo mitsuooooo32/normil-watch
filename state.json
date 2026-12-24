@@ -1,5 +1,6 @@
 {
  "TicketDive": {
+  "empty": false,
   "fails": 0,
   "listed": [
    "https://ticketdive.com/event/261226_BBX",
