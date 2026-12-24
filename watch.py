@@ -20,6 +20,8 @@ from urllib.parse import quote, urljoin
 
 from playwright.sync_api import sync_playwright
 
+import page as webpage
+
 HERE = Path(__file__).resolve().parent
 STATE = HERE / "state.json"
 LIST = HERE / "EVENTS.md"
@@ -232,7 +234,7 @@ def event_day(e):
     return "%04d-%02d-%02d" % tuple(map(int, m.groups())) if m else "9999"
 
 
-def write_list(cfg, state):
+def list_rows(cfg, state):
     today = now().strftime("%Y-%m-%d")
     rows = []
     for site in enabled(cfg):
@@ -241,7 +243,11 @@ def write_list(cfg, state):
             e = s["seen"][url]
             if event_day(e) >= today or re.search("他|〜|~", e["date"]):
                 rows.append((event_day(e), e["title"], site, url, e))
-    rows.sort(key=lambda r: r[:4])
+    return sorted(rows, key=lambda r: r[:4])
+
+
+def write_list(cfg, state):
+    rows = list_rows(cfg, state)
 
     def esc(x):
         return re.sub(r"([\\`*_\[\]<>#|~])", r"\\\1", x)
@@ -318,6 +324,7 @@ def update(cfg, state, site, found, page):
             if url in s["seen"]:
                 s["seen"][url].update(e)
                 continue
+            e["first"] = now().isoformat(timespec="minutes")
             refresh_sales(page, site, url, e)
             sale = [x for x in e.get("sales", []) if datetime.fromisoformat(x) > now()]
             sale = "発売: " + "、".join(map(jp, sale)) if sale else ""
@@ -362,6 +369,12 @@ def check(cfg):
                     page.close()
                     save(state)
                     write_list(cfg, state)
+            try:  # 見た目用なので、失敗しても監視は成功扱い
+                webpage.icon(browser, cfg)
+                webpage.build(cfg, list_rows(cfg, state), now(), ok,
+                              [x for x in SITES if x not in enabled(cfg)])
+            except Exception as e:
+                print("ページの作成に失敗:", e, file=sys.stderr, flush=True)
         finally:
             browser.close()
     return ok
