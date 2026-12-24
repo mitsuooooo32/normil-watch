@@ -5,12 +5,16 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  pages: write
+  id-token: write
 concurrency:
   group: watch
 jobs:
   watch:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    outputs:
+      pages: ${{ steps.pages.outputs.on }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,3 +33,24 @@ jobs:
           git config user.email "watch-bot@users.noreply.github.com"
           git add state.json EVENTS.md
           git diff --cached --quiet || (git commit -m "update state" && git push)
+      - name: ページ公開が有効か確認
+        id: pages
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f site/index.html ] && gh api "repos/$GITHUB_REPOSITORY/pages" >/dev/null 2>&1; then
+            echo "on=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        if: always() && steps.pages.outputs.on == 'true'
+        with:
+          path: site
+  publish:
+    needs: watch
+    if: always() && needs.watch.outputs.pages == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/deploy-pages@v4
