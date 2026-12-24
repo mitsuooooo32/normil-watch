@@ -18,6 +18,7 @@
    "https://ticketdive.com/event/npqpPNw9e4xnRilQs1mB",
    "https://ticketdive.com/event/tgg_0117",
    "https://ticketdive.com/event/tgg_0206",
+   "https://ticketdive.com/event/tgg__0223",
    "https://ticketdive.com/event/xy4qRzn91W9UzBIjV5Lj"
   ],
   "seen": {
@@ -117,7 +118,7 @@
     "venue": "日暮里ネコシアター"
    },
    "https://ticketdive.com/event/idolmariage_93": {
-    "checked": "2026-12-24T19:02+09:00",
+    "checked": "2026-12-24T20:05+09:00",
     "date": "2027/01/10",
     "detail_fails": 0,
     "first": "2026-12-24T18:05+09:00",
@@ -222,6 +223,21 @@
     "title": "2/6(土) TOKYO GIRLS GIRLS extra!!",
     "unclear": false,
     "venue": "APEXIA / バトゥール東京 / WALLY / ナインスパイス / ACE / ARASHI"
+   },
+   "https://ticketdive.com/event/tgg__0223": {
+    "checked": "2026-12-24T20:05+09:00",
+    "date": "2027/02/23",
+    "detail_fails": 0,
+    "first": "2026-12-24T20:05+09:00",
+    "reminded": [],
+    "sales": [
+     "2026-12-12T20:00+09:00",
+     "2026-12-26T20:00+09:00"
+    ],
+    "status": "申込受付中",
+    "title": "2/23(火祝) TOKYO GIRLS GIRLS extra!!",
+    "unclear": false,
+    "venue": "APEXIA / バトゥール東京 / WALLY / ACE / ARASHI"
    },
    "https://ticketdive.com/event/xy4qRzn91W9UzBIjV5Lj": {
     "checked": "2026-12-24T11:39+09:00",

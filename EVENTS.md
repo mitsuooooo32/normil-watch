@@ -1,12 +1,13 @@
 # NORMiL 出演イベント
 
-全16件
+全17件
 
 ※TIGETは監視していません
 
 ## これから発売
 
 - **12/24(木) 23:00** [アイドルマリアージュVol.93～全組25分SP～](https://ticketdive.com/event/idolmariage_93)(TicketDive)
+- **12/26(土) 20:00** [2/23(火祝) TOKYO GIRLS GIRLS extra!!](https://ticketdive.com/event/tgg__0223)(TicketDive)
 
 ## 2026年12月
 
@@ -47,3 +48,6 @@
 
 - **2027/02/06** [2/6(土) TOKYO GIRLS GIRLS extra!!](https://ticketdive.com/event/tgg_0206)  
   APEXIA / バトゥール東京 / WALLY / ナインスパイス / ACE / ARASHI / TicketDive / 申込受付中
+- **2027/02/23** [2/23(火祝) TOKYO GIRLS GIRLS extra!!](https://ticketdive.com/event/tgg__0223)  
+  APEXIA / バトゥール東京 / WALLY / ACE / ARASHI / TicketDive / 申込受付中  
+  発売: 12/26(土) 20:00
