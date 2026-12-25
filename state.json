@@ -224,11 +224,13 @@
     "venue": "APEXIA / バトゥール東京 / WALLY / ナインスパイス / ACE / ARASHI"
    },
    "https://ticketdive.com/event/tgg__0223": {
-    "checked": "2026-12-25T18:59+09:00",
+    "checked": "2026-12-25T19:58+09:00",
     "date": "2027/02/23",
     "detail_fails": 0,
     "first": "2026-12-24T20:05+09:00",
-    "reminded": [],
+    "reminded": [
+     "2026-12-26T20:00+09:00"
+    ],
     "sales": [
      "2026-12-12T20:00+09:00",
      "2026-12-26T20:00+09:00"
