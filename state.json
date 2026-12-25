@@ -23,7 +23,7 @@
   ],
   "seen": {
    "https://ticketdive.com/event/20270120_nikipre": {
-    "checked": "2026-12-25T23:57+09:00",
+    "checked": "2026-12-26T00:56+09:00",
     "date": "2027/01/20",
     "detail_fails": 0,
     "first": "2026-12-25T22:08+09:00",
@@ -241,7 +241,7 @@
     "venue": "APEXIA / バトゥール東京 / WALLY / ナインスパイス / ACE / ARASHI"
    },
    "https://ticketdive.com/event/tgg__0223": {
-    "checked": "2026-12-25T23:57+09:00",
+    "checked": "2026-12-26T00:56+09:00",
     "date": "2027/02/23",
     "detail_fails": 0,
     "first": "2026-12-24T20:05+09:00",
@@ -249,10 +249,9 @@
      "2026-12-26T20:00+09:00"
     ],
     "sales": [
-     "2026-12-12T20:00+09:00",
      "2026-12-26T20:00+09:00"
     ],
-    "status": "申込受付中",
+    "status": "これから受付",
     "title": "2/23(火祝) TOKYO GIRLS GIRLS extra!!",
     "unclear": false,
     "venue": "APEXIA / バトゥール東京 / WALLY / 新宿motion / ACE / ARASHI / BUZZ LIVE 新宿"
