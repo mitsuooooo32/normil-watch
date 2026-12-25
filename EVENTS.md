@@ -1,12 +1,13 @@
 # NORMiL 出演イベント
 
-全16件
+全17件
 
 ※TIGETは監視していません
 
 ## これから発売
 
 - **12/26(土) 20:00** [2/23(火祝) TOKYO GIRLS GIRLS extra!!](https://ticketdive.com/event/tgg__0223)(TicketDive)
+- **12/26(土) 22:00** [\#ﾆｷﾌﾟﾚ『シブヤチャンプルー』2027.12.20](https://ticketdive.com/event/20270120_nikipre)(TicketDive)
 
 ## 2026年12月
 
@@ -34,6 +35,9 @@
   APEXIA / ACE / ARASHI / TicketDive / 申込受付中
 - **2027/01/19** [冠Fes-カンフェス-GO!!](https://ticketdive.com/event/kanfes_0119)  
   BLAZE GOTANDA / TicketDive / 申込受付中
+- **2027/01/20** [\#ﾆｷﾌﾟﾚ『シブヤチャンプルー』2027.12.20](https://ticketdive.com/event/20270120_nikipre)  
+  渋谷近未来会館 / TicketDive / これから受付  
+  発売: 12/26(土) 22:00
 - **2027/01/23** [『冠Fes-カンフェス-無銭大感謝祭SP！2027』day1](https://ticketdive.com/event/kanfes_270123)  
   イオンモール幕張新都心 グランドモール 1階グランドスクエア / TicketDive / 申込受付中
 - **2027/01/26** [1/26(火) KAWAII PARTY CIRCUIT DX](https://ticketdive.com/event/KP_0126)  
