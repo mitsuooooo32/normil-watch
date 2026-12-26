@@ -1,13 +1,11 @@
 # NORMiL 出演イベント
 
-全17件
+全16件
 
 ※TIGETは監視していません
 
 ## 2026年12月
 
-- **2026/12/26** [バズバズリサイタルX 'Mas](https://ticketdive.com/event/261226_BBX)  
-  渋谷音楽堂 / TicketDive / 受付終了
 - **2026/12/29** [Girls Carnival vol.20](https://ticketdive.com/event/MoMtJQjtireesWNSysmH)  
   日暮里ネコシアター / TicketDive / 申込受付中
 - **2026/12/30** [Girls Carnival vol.21](https://ticketdive.com/event/npqpPNw9e4xnRilQs1mB)  
