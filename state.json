@@ -10,6 +10,7 @@
    "https://ticketdive.com/event/KP_0126",
    "https://ticketdive.com/event/KP__0109",
    "https://ticketdive.com/event/MoMtJQjtireesWNSysmH",
+   "https://ticketdive.com/event/chulamatyuri_0212",
    "https://ticketdive.com/event/idolmariage_93",
    "https://ticketdive.com/event/kanfes_0119",
    "https://ticketdive.com/event/kanfes_270123",
@@ -130,6 +131,21 @@
     "unclear": false,
     "venue": "日暮里ネコシアター"
    },
+   "https://ticketdive.com/event/chulamatyuri_0212": {
+    "checked": "2026-12-28T20:11+09:00",
+    "date": "2027/02/12",
+    "detail_fails": 0,
+    "first": "2026-12-28T20:11+09:00",
+    "reminded": [],
+    "sales": [
+     "2026-12-16T22:00+09:00",
+     "2026-12-17T20:00+09:00"
+    ],
+    "status": "申込受付中",
+    "title": "ちゅらまちゅりサーキット",
+    "unclear": false,
+    "venue": "WWW X / WWW他"
+   },
    "https://ticketdive.com/event/idolmariage_93": {
     "checked": "2026-12-27T23:49+09:00",
     "date": "2027/01/10",
@@ -238,7 +254,7 @@
     "venue": "APEXIA / バトゥール東京 / WALLY / ナインスパイス / ACE / ARASHI"
    },
    "https://ticketdive.com/event/tgg__0223": {
-    "checked": "2026-12-27T19:50+09:00",
+    "checked": "2026-12-28T20:11+09:00",
     "date": "2027/02/23",
     "detail_fails": 0,
     "first": "2026-12-24T20:05+09:00",

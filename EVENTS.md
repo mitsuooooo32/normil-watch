@@ -1,6 +1,6 @@
 # NORMiL 出演イベント
 
-全16件
+全17件
 
 ※TIGETは監視していません
 
@@ -40,5 +40,7 @@
 
 - **2027/02/06** [2/6(土) TOKYO GIRLS GIRLS extra!!](https://ticketdive.com/event/tgg_0206)  
   APEXIA / バトゥール東京 / WALLY / ナインスパイス / ACE / ARASHI / TicketDive / 申込受付中
+- **2027/02/12** [ちゅらまちゅりサーキット](https://ticketdive.com/event/chulamatyuri_0212)  
+  WWW X / WWW他 / TicketDive / 申込受付中
 - **2027/02/23** [2/23(火祝) TOKYO GIRLS GIRLS extra!!](https://ticketdive.com/event/tgg__0223)  
   APEXIA / バトゥール東京 / WALLY / 新宿motion / ACE / ARASHI / BUZZ LIVE 新宿 / TicketDive / 申込受付中
