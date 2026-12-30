@@ -1,15 +1,11 @@
 # NORMiL 出演イベント
 
-全16件
+全14件
 
 ※TIGETは監視していません
 
 ## 2026年12月
 
-- **2026/12/30** [Girls Carnival vol.21](https://ticketdive.com/event/npqpPNw9e4xnRilQs1mB)  
-  日暮里ネコシアター / TicketDive / 受付終了
-- **2026/12/30** [Girl’Bomb!! -2026FINAL-（12/30）](https://ticketdive.com/event/Girlsbomb_2026FINAL)  
-  品川インターシティホール / TicketDive / 受付終了
 - **2026/12/31** [GIRLS BOX VOL.298 -2026FINAL–（12/31）](https://ticketdive.com/event/GIRLSBOX_2026FINAL)  
   品川インターシティホール / TicketDive / 申込受付中
 ## 2027年1月
