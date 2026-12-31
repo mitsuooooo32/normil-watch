@@ -1,13 +1,9 @@
 # NORMiL 出演イベント
 
-全14件
+全13件
 
 ※TIGETは監視していません
 
-## 2026年12月
-
-- **2026/12/31** [GIRLS BOX VOL.298 -2026FINAL–（12/31）](https://ticketdive.com/event/GIRLSBOX_2026FINAL)  
-  品川インターシティホール / TicketDive / 受付終了
 ## 2027年1月
 
 - **2027/01/09** [1/9(土) KAWAII PARTY CIRCUIT](https://ticketdive.com/event/KP__0109)  
